@@ -3,6 +3,8 @@ from dotenv import load_dotenv
 
 from implementation.answer import answer_question
 
+import utils.transport
+import utils.session
 load_dotenv(override=True)
 
 
