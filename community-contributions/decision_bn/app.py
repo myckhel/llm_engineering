@@ -371,6 +371,8 @@ if st.session_state.bn is not None:
             st.markdown("## Network Structure")
             import pyagrum as gum
             
+import utils.transport
+import utils.session
             # Get pyAgrum BN object and display it
             agrum_bn = bn.get_bn_graph()
             dot_string = agrum_bn.toDot()
